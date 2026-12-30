@@ -29,7 +29,7 @@ jobs:
           INPUT_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
           INPUT_USER: ${{ github.repository_owner }}
           INPUT_TEMPLATE: classic
-          INPUT_BASE: header, activity, community, metadata
+          INPUT_BASE: header, activity, community, repositories, metadata
           INPUT_CONFIG_TIMEZONE: Asia/Manila
           INPUT_PLUGIN_LANGUAGES: "yes"
           INPUT_PLUGIN_LANGUAGES_LIMIT: "6"
