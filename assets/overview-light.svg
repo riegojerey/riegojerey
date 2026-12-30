@@ -5,14 +5,14 @@
 <text x="24" y="36" font-size="16" font-weight="600" fill="#1f2328">GitHub activity</text>
 <text x="24" y="56" font-size="12" fill="#59636e">On GitHub since 2018</text>
 <text x="24" y="92" font-size="13" fill="#59636e">Contributions, last 12 months</text>
-<text x="391" y="92" font-size="14" font-weight="600" text-anchor="end" fill="#1f2328">311</text>
+<text x="391" y="92" font-size="14" font-weight="600" text-anchor="end" fill="#1f2328">120</text>
 <text x="24" y="120" font-size="13" fill="#59636e">Commits</text>
-<text x="391" y="120" font-size="14" font-weight="600" text-anchor="end" fill="#1f2328">271</text>
+<text x="391" y="120" font-size="14" font-weight="600" text-anchor="end" fill="#1f2328">93</text>
 <text x="24" y="148" font-size="13" fill="#59636e">Pull requests</text>
-<text x="391" y="148" font-size="14" font-weight="600" text-anchor="end" fill="#1f2328">11</text>
+<text x="391" y="148" font-size="14" font-weight="600" text-anchor="end" fill="#1f2328">9</text>
 <text x="24" y="176" font-size="13" fill="#59636e">Repositories created</text>
-<text x="391" y="176" font-size="14" font-weight="600" text-anchor="end" fill="#1f2328">23</text>
+<text x="391" y="176" font-size="14" font-weight="600" text-anchor="end" fill="#1f2328">12</text>
 <text x="24" y="204" font-size="13" fill="#59636e">Public repositories</text>
-<text x="391" y="204" font-size="14" font-weight="600" text-anchor="end" fill="#1f2328">32</text>
+<text x="391" y="204" font-size="14" font-weight="600" text-anchor="end" fill="#1f2328">33</text>
 </g>
 </svg>
