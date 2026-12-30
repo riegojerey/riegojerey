@@ -1,0 +1,49 @@
+name: Metrics
+
+on:
+  schedule:
+    - cron: "30 16 * * *" # daily, 00:30 Philippine time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/scripts/render-metrics.sh, .github/workflows/metrics.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-update
+  cancel-in-progress: false
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Render metrics
+        env:
+          # METRICS_TOKEN (a personal token) is used when set; it lets the card count private work.
+          INPUT_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
+          INPUT_USER: ${{ github.repository_owner }}
+          INPUT_TEMPLATE: classic
+          INPUT_BASE: header, activity, community, metadata
+          INPUT_CONFIG_TIMEZONE: Asia/Manila
+          INPUT_PLUGIN_LANGUAGES: "yes"
+          INPUT_PLUGIN_LANGUAGES_LIMIT: "6"
+          INPUT_PLUGIN_LANGUAGES_IGNORED: "html, css, dockerfile, makefile, batchfile, jinja"
+          INPUT_PLUGIN_ISOCALENDAR: "yes"
+          INPUT_PLUGIN_ISOCALENDAR_DURATION: full-year
+          INPUT_PLUGINS_ERRORS_FATAL: "yes"
+        run: bash .github/scripts/render-metrics.sh github-metrics.svg
+      - name: Commit if changed
+        run: |
+          git add github-metrics.svg
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update metrics"
+          git pull --rebase
+          git push

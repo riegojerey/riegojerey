@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200" role="img" aria-label="Riego Jeremy Terte, electronics engineer">
+<title>Riego Jeremy Terte, electronics engineer</title>
+<rect width="840" height="200" rx="12" fill="#f6f8fa"/>
+<g fill="none" stroke="#d1d9e0" stroke-width="1.5">
+  <path d="M0 150 H120 L150 120 H230"/><path d="M610 120 H690 L720 150 H840"/>
+  <path d="M0 50 H60 L80 70 H150"/><path d="M690 70 H760 L780 50 H840"/>
+</g>
+<g fill="#d1d9e0"><circle cx="230" cy="120" r="4"/><circle cx="150" cy="70" r="4"/><circle cx="610" cy="120" r="4"/><circle cx="690" cy="70" r="4"/></g>
+<g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" text-anchor="middle">
+  <text x="420" y="98" font-size="44" font-weight="700" fill="#1f2328" letter-spacing="-0.5">Riego Jeremy Terte</text>
+  <text x="420" y="134" font-size="18" fill="#59636e">Electronics engineer: circuits, firmware, and the software around them</text>
+  <rect x="330" y="152" width="180" height="3" rx="1.5" fill="#1d4ed8"/>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+name: README
+
+on:
+  schedule:
+    - cron: "0 16 * * *" # daily, 00:00 Philippine time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [README.gtpl, .github/scripts/render-readme.py, .github/workflows/readme.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-update
+  cancel-in-progress: false
+
+jobs:
+  readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Render README
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 .github/scripts/render-readme.py README.gtpl README.md
+      - name: Commit if changed
+        run: |
+          git add README.md
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update README"
+          git pull --rebase
+          git push
