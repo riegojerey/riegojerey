@@ -1,0 +1,42 @@
+name: Update stats
+
+on:
+  schedule:
+    - cron: "0 16 * * *" # daily, 00:00 Philippine time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/stats.py, .github/workflows/stats.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: a read-only personal token in the STATS_TOKEN secret is used instead when set.
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+          STATS_USER: ${{ github.repository_owner }}
+        run: python3 scripts/stats.py
+
+      - name: Commit if changed
+        run: |
+          git add assets
+          if git diff --cached --quiet; then
+            echo "No change"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update stats"
+          git push
