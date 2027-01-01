@@ -32,10 +32,10 @@
 
 ### Active projects
 
+- [exoidduinoblocks](https://github.com/riegojerey/exoidduinoblocks) - ExoiDuino is a block-based programming environment for Arduino, developed by Exoid…
 - [Homepage](https://github.com/riegojerey/Homepage) - My portfolio site: Next.js static export on GitHub Pages
 - [omarchy-dual-battery-power](https://github.com/riegojerey/omarchy-dual-battery-power) - Omarchy Power widget with each battery shown on its own, for dual-battery laptops like…
 - [quotemaker](https://github.com/riegojerey/quotemaker) - Smart home quotation maker: BOQ, Proforma Invoice and DUPA PDF
-- [exoidduinoblocks](https://github.com/riegojerey/exoidduinoblocks) - ExoiDuino is a block-based programming environment for Arduino, developed by Exoid…
 - [ExoidTrackr](https://github.com/riegojerey/ExoidTrackr) - ExoidTrackr is a tool-tracking application that uses barcode scanning to help you…
 
 </td>
@@ -43,11 +43,11 @@
 
 ### Recent pull requests
 
+- [Starter-kit sensor blocks (v1.2.0)](https://github.com/riegojerey/exoidduinoblocks/pull/4) on [riegojerey/exoidduinoblocks](https://github.com/riegojerey/exoidduinoblocks)
+- [Keep the Windows installer small](https://github.com/riegojerey/exoidduinoblocks/pull/3) on [riegojerey/exoidduinoblocks](https://github.com/riegojerey/exoidduinoblocks)
+- [ExoBlocks 1.1: redesigned UI, Serial Monitor, examples, more boards](https://github.com/riegojerey/exoidduinoblocks/pull/2) on [riegojerey/exoidduinoblocks](https://github.com/riegojerey/exoidduinoblocks)
+- [Upgrade Blockly 13, Electron 45, Arduino CLI 1.6.1 and fix code generation](https://github.com/riegojerey/exoidduinoblocks/pull/1) on [riegojerey/exoidduinoblocks](https://github.com/riegojerey/exoidduinoblocks)
 - [chore(lgu): update Isabela mayors and vice mayors for 2025-2028 term](https://github.com/bettergovph/bettergov/pull/786) on [bettergovph/bettergov](https://github.com/bettergovph/bettergov)
-- [chore: update Ramon, Isabela mayor](https://github.com/bettergovph/bettergov/pull/785) on [bettergovph/bettergov](https://github.com/bettergovph/bettergov)
-- [Blank default quantities](https://github.com/riegojerey/quotemaker/pull/6) on [riegojerey/quotemaker](https://github.com/riegojerey/quotemaker)
-- [Built-in services and prices](https://github.com/riegojerey/quotemaker/pull/5) on [riegojerey/quotemaker](https://github.com/riegojerey/quotemaker)
-- [docs: README for the new PDF and General Requirements](https://github.com/riegojerey/quotemaker/pull/4) on [riegojerey/quotemaker](https://github.com/riegojerey/quotemaker)
 
 </td>
 </tr>
